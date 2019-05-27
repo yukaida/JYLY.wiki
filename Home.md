@@ -1,0 +1,3 @@
+Welcome to the JYLY wiki!
+It is a Personal semester project
+![](http://bmob-cdn-23167.b0.upaiyun.com/2019/05/27/2208e20d404c214f80b19799ff08c393.png)![](http://bmob-cdn-23167.b0.upaiyun.com/2019/05/27/469e1646408f25cb80e8f42f09363644.png)![](http://bmob-cdn-23167.b0.upaiyun.com/2019/05/27/469e1646408f25cb80e8f42f09363644.png)![](http://bmob-cdn-23167.b0.upaiyun.com/2019/05/27/0d6264cf4059bbc98011dcc1ee1d5ae6.png)
