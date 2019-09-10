@@ -5,7 +5,6 @@ It is a Personal semester project
 
 * [完整预览](https://github.com/yukaida/JYLY/blob/master/show.png)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
