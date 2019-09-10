@@ -5,7 +5,7 @@ Welcome to the JYLY wiki!
 
 ## App演示文件
 
-* [主功能清晰大图](https://github.com/yukaida/JYLY/blob/master/show.png)
+    * [主功能清晰大图](https://github.com/yukaida/JYLY/blob/master/show.png)
     * [演示视频](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
