@@ -1,9 +1,9 @@
 Welcome to the JYLY wiki!
 3505 第五小组 组长：余凯达（功能实现）  组员：夏玉香（设计文档） 组员：徐凤（系统分析）
 [[https://github.com/yukaida/JYLY/blob/master/show.png]]
-## App主要功能大图
+## App演示文件
 
-* [完整预览](https://github.com/yukaida/JYLY/blob/master/show.png)
+    * [主功能清晰大图](https://github.com/yukaida/JYLY/blob/master/show.png)
     * [演示视频](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Install Kingfisher]()
 ## Migration Guide
