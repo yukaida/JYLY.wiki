@@ -1,9 +1,11 @@
 Welcome to the JYLY wiki!
-
+3505 第五小组                                                                                                       
+组长：余凯达（app开发）|组员：夏玉香（需求分析）| 组员：徐凤（材料整理）
 [[https://github.com/yukaida/JYLY/blob/master/show.png]]
 
 
 ## App演示文件
+
 
 * [主功能清晰大图](https://github.com/yukaida/JYLY/blob/master/show.png)
     * [演示视频](https://www.bilibili.com/video/av67249734)
