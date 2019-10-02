@@ -1,5 +1,7 @@
 Welcome to the JYLY wiki!
 
+[[https://github.com/yukaida/JYLY/blob/master/show.png]]
+
 
 ## App演示文件
 
