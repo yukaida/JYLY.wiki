@@ -1,7 +1,7 @@
 Welcome to the JYLY wiki!
 江西师范大学软件学院  3505小组                                                                                                       
 
-组长：余凯达 （app开发）|组员：夏玉香（需求分析）|组员：徐凤（文档编辑）
+组长：余凯达 （app开发） |  组员：夏玉香（需求分析）  |  组员：徐凤（文档编辑）
 [[https://github.com/yukaida/JYLY/blob/master/show.png]]
 
 
